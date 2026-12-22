@@ -30,7 +30,7 @@ The run writes the energy at each step to `Monte_Carlo.dat`. It can take a long 
 
 ### Results
 |              Initial lattice                   |          Before (blue) and after (red)       |
-| ![Initial lattice](images/initial_lattice.png) | ![Before and after](images/before_after.png) |
+| ![Initial lattice](initial_lattice.png) | ![Before and after](images/before_after.png) |
 
 |           Energy distribution             |                Energy vs steps                 |
 | ![Histogram](images/energy_histogram.png) | ![Energy vs steps](images/energy_vs_steps.png) |
