@@ -34,7 +34,7 @@ The run writes the energy at each step to `Monte_Carlo.dat`. It can take a long 
 | ![Initial lattice](initial_lattice.png) | ![Before and after](before_after.png) |
 
 |           Energy distribution             |                Energy vs steps                 |
-| ![Histogram](energy_histogram.png) | ![Energy vs steps](images/energy_vs_steps.png) |
+| ![Histogram](energy_histogram.png) | ![Energy vs steps](energy_vs_steps.png) |
 
 ### Observations
 - The ordered lattice becomes disordered during the simulation.
